@@ -110,3 +110,36 @@ For script creators
     </td>
   </tr>
 </table>
+
+#### List of seats
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/41ae27af-55f3-405d-98be-54e3ec86d57b" width="100"/></td>
+    <td>Описание к изображению 1.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/34199116-1df9-4ef8-b721-5ab2d7f04847" width="100"/></td>
+    <td>Описание к изображению 2.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/e294ee2b-7158-4ddf-b5c3-f869db3d646d" width="100"/></td>
+    <td>Описание к изображению 3.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/5d7266bf-add2-445c-a806-feaf165b5440" width="100"/></td>
+    <td>Описание к изображению 4.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/3e69748e-c133-4ee4-8097-097524a5c3ad" width="100"/></td>
+    <td>Описание к изображению 5.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/5976f212-a67d-43fd-ba19-1c2b984168e3" width="100"/></td>
+    <td>Описание к изображению 6.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/a462ebb1-4cf6-40ca-a2c5-4ac69f1dd234" width="100"/></td>
+    <td>Описание к изображению 7.</td>
+  </tr>
+</table>
+
