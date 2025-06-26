@@ -143,3 +143,28 @@ For script creators
   </tr>
 </table>
 
+## Files that change the environment
+```
+- cs4_14_0.ybn  
+- cs4_14_2.ybn  
+- cs4_14_5.ybn  
+- cs4_14_armco02.ydr  
+- cs4_14_armco03.ydr  
+- cs4_14_grass_1.ymap  
+- cs4_14_land_05.ydr  
+- cs4_14_land_11.ydr  
+- cs4_14_land_11_ed.ydr  
+- cs4_14_land_slod1_children.ydd  
+- cs4_14_props_combo02_slod_children.ydd  
+- cs4_14_props_combo07_slod_children.ydd  
+- cs4_lod_14_slod2_children.ydd  
+- cs4_roadsb_dtjnc_d06.ydr  
+- cs4_roadsb09.ydr  
+- hi@cs4_14_0.ybn  
+- hi@cs4_14_2.ybn  
+- hi@cs4_14_5.ybn  
+- lr_cs4_14_critical_4.ymap  
+- lr_cs4_14_critical_5.ymap  
+- lr_cs4_14_long_0.ymap  
+- lr_cs4_14_strm_1.ymap  
+```
