@@ -97,17 +97,17 @@ For script creators
   <tr>
     <td><img src="https://github.com/user-attachments/assets/472a8175-f440-4731-b738-04827f56b96f" width="100"/></td>
     <td>
-      gc_logi_v2_prop_pallet_atomic_01a<br>
-      gc_logi_v2_prop_pallet_atomic_01b<br>
-      gc_logi_v2_prop_pallet_atomic_01c.
+      gc_logi_v2_prop_pallet_cluckin_01a<br>
+      gc_logi_v2_prop_pallet_cluckin_01b<br>
+      gc_logi_v2_prop_pallet_cluckin_01c
     </td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/3a19a399-f9a8-4a53-950d-1f9caedd64f3" width="100"/></td>
     <td>
-      gc_logi_v2_prop_pallet_bahama_01a<br>
-      gc_logi_v2_prop_pallet_bahama_01b<br>
-      gc_logi_v2_prop_pallet_bahama_01c
+      gc_logi_v2_prop_pallet_atomic_01a<br>
+      gc_logi_v2_prop_pallet_atomic_01b<br>
+      gc_logi_v2_prop_pallet_atomic_01c
     </td>
   </tr>
 </table>
