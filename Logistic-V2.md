@@ -29,7 +29,6 @@ Texture Replacement Guide: https://youtu.be/WNIQKLO5qHE
     <td>
       YTD NAME: gc_logi_v2_exterior<br>
       Texture NAME: logi_v2_posters_exterior
-      LOD Texture NAME: logi_v2_posters_exterior_lod
     </td>
   </tr>
   <tr>
