@@ -53,17 +53,11 @@ For script creators
   <tr>
     <td><img src="https://github.com/user-attachments/assets/a0a40f42-b404-4713-8966-5f126721d667" width="100"/></td>
     <td>
-      gc_logi_v2_prop_pallet_tv
-    </td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/7d6221e5-7983-49d6-bbdd-01c29c89d773" width="100"/></td>
-    <td>
       gc_logi_v2_prop_pallet_cement
     </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/89575cf3-f403-4d1f-9666-87c175f53d4c" width="100"/></td>
+    <td><img src="https://github.com/user-attachments/assets/7d6221e5-7983-49d6-bbdd-01c29c89d773" width="100"/></td>
     <td>
       gc_logi_v2_prop_pallet_dailyglobe_01a<br>
       gc_logi_v2_prop_pallet_dailyglobe_01b<br>
@@ -71,19 +65,23 @@ For script creators
     </td>
   </tr>
   <tr>
+    <td><img src="https://github.com/user-attachments/assets/89575cf3-f403-4d1f-9666-87c175f53d4c" width="100"/></td>
+    <td>
+      gc_logi_v2_prop_pallet_tv
+    </td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/user-attachments/assets/d97b2bac-7d26-422b-b753-ef8f192124b0" width="100"/></td>
     <td>
-      gc_logi_v2_prop_pallet_autoexotic_01a<br>
-      gc_logi_v2_prop_pallet_autoexotic_01b<br>
-      gc_logi_v2_prop_pallet_autoexotic_01c
+      gc_logi_v2_prop_pallet_piants
     </td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/2d2892bd-61f8-46ab-a058-3b1746a87a4d" width="100"/></td>
     <td>
-      gc_logi_v2_prop_pallet_bainko_01a<br>
-      gc_logi_v2_prop_pallet_bainko_01b<br>
-      gc_logi_v2_prop_pallet_bainko_01c
+      gc_logi_v2_prop_pallet_autoexotic_01a<br>
+      gc_logi_v2_prop_pallet_autoexotic_01b<br>
+      gc_logi_v2_prop_pallet_autoexotic_01c
     </td>
   </tr>
   <tr>
