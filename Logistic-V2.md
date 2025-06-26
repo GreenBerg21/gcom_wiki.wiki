@@ -40,7 +40,7 @@ Main textures and their location in YTD libraries. You can safely replace all th
 </table>
 
 ### Props
-#### for script creators
+For script creators
 
 <table>
   <tr>
