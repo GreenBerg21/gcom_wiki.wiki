@@ -129,7 +129,7 @@ For script creators
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/5d7266bf-add2-445c-a806-feaf165b5440" width="100"/></td>
-    <td>gc_logi_v2_sofa_01a</td>
+    <td>gc_logi_v2_prop_comf_chair</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/3e69748e-c133-4ee4-8097-097524a5c3ad" width="100"/></td>
