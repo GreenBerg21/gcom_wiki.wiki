@@ -1,5 +1,6 @@
 ## Changing textures
-Main textures and their location in YTD libraries. You can safely replace all the textures in the interior with any you want, but the main thing is to follow the instructions specified in this video (to avoid possible errors or crashes when launching the resource) https://youtu.be/WNIQKLO5qHE
+Main textures and their location in YTD libraries. You can safely replace all the textures in the interior with any you want, but the main thing is to follow the instructions specified in this video (to avoid possible errors or crashes when launching the resource). 
+Texture Replacement Guide: https://youtu.be/WNIQKLO5qHE
 
 <table>
   <tr>
