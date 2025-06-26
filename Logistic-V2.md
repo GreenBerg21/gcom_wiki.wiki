@@ -120,27 +120,27 @@ For script creators
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/34199116-1df9-4ef8-b721-5ab2d7f04847" width="100"/></td>
-    <td>Описание к изображению 2.</td>
+    <td>gc_logi_v2_canteen_chair</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/e294ee2b-7158-4ddf-b5c3-f869db3d646d" width="100"/></td>
-    <td>Описание к изображению 3.</td>
+    <td>gc_logi_v2_sofa_01a</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/5d7266bf-add2-445c-a806-feaf165b5440" width="100"/></td>
-    <td>Описание к изображению 4.</td>
+    <td>gc_logi_v2_sofa_01a</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/3e69748e-c133-4ee4-8097-097524a5c3ad" width="100"/></td>
-    <td>Описание к изображению 5.</td>
+    <td>gc_logi_v2_studychair_01a</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/5976f212-a67d-43fd-ba19-1c2b984168e3" width="100"/></td>
-    <td>Описание к изображению 6.</td>
+    <td>gc_logi_v2_studychair_01b</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/a462ebb1-4cf6-40ca-a2c5-4ac69f1dd234" width="100"/></td>
-    <td>Описание к изображению 7.</td>
+    <td>gc_logi_v2_office_chair_static</td>
   </tr>
 </table>
 
