@@ -28,7 +28,7 @@ Texture Replacement Guide: https://youtu.be/WNIQKLO5qHE
     <td><img src="https://github.com/user-attachments/assets/74d1f009-7fd0-416f-9b5c-08c65f714acc" width="250"/></td>
     <td>
       YTD NAME: gc_logi_v2_exterior<br>
-      Texture NAME: logi_v2_posters_exterior
+      Texture NAME: logi_v2_posters_exterior<br>
       LOD Texture NAME: logi_v2_posters_exterior_lod
     </td>
   </tr>
