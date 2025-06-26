@@ -116,7 +116,7 @@ For script creators
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/41ae27af-55f3-405d-98be-54e3ec86d57b" width="100"/></td>
-    <td>Описание к изображению 1.</td>
+    <td>gc_logi_v2_office_wheel_chair</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/34199116-1df9-4ef8-b721-5ab2d7f04847" width="100"/></td>
