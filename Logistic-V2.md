@@ -143,6 +143,23 @@ For script creators
   </tr>
 </table>
 
+### List of doors
+```
+- gc_logi_v2_ext_gate_01_l  
+- gc_logi_v2_ext_gate_01_r  
+- gc_logi_v2_ext_fence_door  
+- gc_logi_v2_backenter_door_l  
+- gc_logi_v2_backenter_door_r  
+- gc_logi_v2_enter_door_l  
+- gc_logi_v2_enter_door_r  
+- gc_logi_v2_garage_door  
+- gc_logi_v2_toilet_cab_door  
+- gc_logi_v2_int_door  
+- gc_logi_v2_int_door_02  
+- gc_logi_v2_int_door_s  
+- gc_logi_v2_int_lection_door  
+- gc_logi_v2_int_secur_door  
+```
 ## Files that change the environment
 ```
 - cs4_14_0.ybn  
