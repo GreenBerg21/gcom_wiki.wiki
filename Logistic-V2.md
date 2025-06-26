@@ -39,9 +39,9 @@ Main textures and their location in YTD libraries. You can safely replace all th
   </tr>
 </table>
 
-### Props
+## Props
 For script creators
-#### Warehouse pallets
+### Warehouse pallets
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/6c4e68cb-7852-435d-8f1f-36b54266850a" width="100"/></td>
@@ -111,7 +111,7 @@ For script creators
   </tr>
 </table>
 
-#### List of seats
+### List of seats
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/41ae27af-55f3-405d-98be-54e3ec86d57b" width="100"/></td>
