@@ -41,7 +41,7 @@ Main textures and their location in YTD libraries. You can safely replace all th
 
 ### Props
 For script creators
-
+#### Warehouse pallets
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/6c4e68cb-7852-435d-8f1f-36b54266850a" width="100"/></td>
