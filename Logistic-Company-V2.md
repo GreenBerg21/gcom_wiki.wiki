@@ -8,24 +8,21 @@
     </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/fc814b06-5b50-4085-8745-831487e39345" width="250"/></td>
+    <td><img src="https://github.com/user-attachments/assets/bacee79c-d7d6-4ff8-a74e-677f795414f2" width="250"/></td>
     <td>
-      YTD NAME: gc_logi_v2_int
+      garage_no_crates
     </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/77852cc7-5c9d-4d32-8f25-064204e3b90f" width="250"/></td>
+    <td><img src="https://github.com/user-attachments/assets/af190c8b-9bb3-421b-bf9f-1cdeb9a7024e" width="250"/></td>
     <td>
-      YTD NAME: gc_logi_v2_int<br>
-      Texture NAME: logi_v2_usa_blackwhite_alpha
+      garage_no_stops
     </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/74d1f009-7fd0-416f-9b5c-08c65f714acc" width="250"/></td>
+    <td><img src="https://github.com/user-attachments/assets/05fa1586-eaf3-4108-81a7-a6f99fbd456b" width="250"/></td>
     <td>
-      YTD NAME: gc_logi_v2_exterior<br>
-      Texture NAME: logi_v2_posters_exterior<br>
-      LOD Texture NAME: logi_v2_posters_exterior_lod
+      garage_clear
     </td>
   </tr>
 </table>
