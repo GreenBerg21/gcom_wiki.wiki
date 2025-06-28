@@ -1,5 +1,11 @@
 ## Garage Sets
 
+Garage Sets
+1. Select the garage set you need
+2. Find the set with the same name in the [variants] folder and copy the .ytyp file
+3. Go to the stream folder and paste the copied file, agreeing to the replacement
+4. Restart the server completely and check your garage
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/f2a676a4-6361-411d-b5e5-61255e6d6ed6" width="200"/></td>
