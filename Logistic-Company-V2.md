@@ -31,6 +31,12 @@ Garage Sets
       garage_clear
     </td>
   </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/67011c30-0ddc-4008-95f3-0115d46533e7" width="200"/></td>
+    <td>
+      garage_mechanics
+    </td>
+  </tr>
 </table>
 
 ## Changing textures
