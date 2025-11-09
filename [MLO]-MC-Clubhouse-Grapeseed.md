@@ -43,26 +43,57 @@ gc_bclub_basement_door
 
 List of seats:
 <table>
+
   <tr>    
-<td><img width="600" height="600" alt="gc_bclub_bar_chair" src="https://github.com/user-attachments/assets/550b0adf-8994-46f7-850f-f3752b55f646" width="200"/>
+<td><img width="200" height="200" alt="gc_bclub_bar_chair" src="https://github.com/user-attachments/assets/550b0adf-8994-46f7-850f-f3752b55f646" width="200"/>
     <td>
       gc_bclub_bar_chair
     </td>
   </tr>
-    <td><img src="https://github.com/user-attachments/assets/af190c8b-9bb3-421b-bf9f-1cdeb9a7024e" width="200"/></td>
 
+  <tr>    
+<td><img width="200" height="200" alt="gc_bclub_scene_chair" src="https://github.com/user-attachments/assets/19530797-844d-42ae-80fc-1941b53ec388" />
+    <td>
+      gc_bclub_scene_chair
     </td>
   </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/05fa1586-eaf3-4108-81a7-a6f99fbd456b" width="200"/></td>
+
+  <tr>    
+<td><img width="200" height="200" alt="gc_bclub_lounge_sofa" src="https://github.com/user-attachments/assets/157d77ad-b151-41ca-af63-d52627cdc9f5" />
     <td>
-      garage_clear
+      gc_bclub_lounge_sofa
     </td>
   </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/67011c30-0ddc-4008-95f3-0115d46533e7" width="200"/></td>
+
+  <tr>    
+<td>
+<img width="200" height="200" alt="gc_bclub_prop_chair_01" src="https://github.com/user-attachments/assets/c8168f24-7293-456e-b8e7-b446bb3ee994" />
     <td>
-      garage_mechanics
+      gc_bclub_prop_chair_01
+    </td>
+  </tr>
+
+  <tr>    
+<td>
+<img width="200" height="200" alt="gc_bclub_prop_chest_sofa_01" src="https://github.com/user-attachments/assets/370e9f14-569c-4c27-bfd5-1bd3c3764f6b" />
+    <td>
+      gc_bclub_prop_chest_sofa_01
+    </td>
+  </tr>
+
+  <tr>    
+<td>
+<img width="200" height="200" alt="gc_bclub_prop_chest_sofa_02" src="https://github.com/user-attachments/assets/75314754-6702-412c-9a36-297b06bbee38" />
+    <td>
+      gc_bclub_prop_chest_sofa_02
+    </td>
+  </tr>
+
+  <tr>    
+<td>
+<img width="200" height="200" alt="gc_bclub_prop_chest_sofa_03" src="https://github.com/user-attachments/assets/de8581a2-2e42-4b47-9b91-e18e7c9b483e" />
+    <td>
+      gc_bclub_prop_chest_sofa_03
     </td>
   </tr>
 </table>
