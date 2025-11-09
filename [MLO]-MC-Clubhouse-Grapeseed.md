@@ -44,7 +44,6 @@ gc_bclub_basement_door
 List of seats:
 <table>
   <tr><img width="600" height="600" alt="gc_bclub_bar_chair" src="https://github.com/user-attachments/assets/2a87a584-6ec2-486d-8018-a5faada00e87" /> <td> width="200"/></td>
-    <td>
       gc_bclub_bar_chair
     </td>
   </tr>
