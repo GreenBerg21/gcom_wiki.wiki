@@ -41,12 +41,11 @@ gc_bclub_door_metal_r
 gc_bclub_basement_door
 ```
 
-
+List of seats:
 <table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/f2a676a4-6361-411d-b5e5-61255e6d6ed6" width="200"/></td>
+  <tr><img width="600" height="600" alt="gc_bclub_bar_chair" src="https://github.com/user-attachments/assets/2a87a584-6ec2-486d-8018-a5faada00e87" /> <td> width="200"/></td>
     <td>
-      default
+      gc_bclub_bar_chair
     </td>
   </tr>
   <tr>
