@@ -43,13 +43,13 @@ gc_bclub_basement_door
 
 List of seats:
 <table>
-  <tr><img width="600" height="600" alt="gc_bclub_bar_chair" src="https://github.com/user-attachments/assets/2a87a584-6ec2-486d-8018-a5faada00e87" /> <td> width="200"/></td>
-      gc_bclub_bar_chair
-    </td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/bacee79c-d7d6-4ff8-a74e-677f795414f2" width="200"/></td>
+  <tr>    
+<td><
+<img width="600" height="600" alt="gc_bclub_bar_chair" src="https://github.com/user-attachments/assets/550b0adf-8994-46f7-850f-f3752b55f646" />
+/td>
     <td>
+      garage_no_stops
+    </td>
       garage_no_crates
     </td>
   </tr>
