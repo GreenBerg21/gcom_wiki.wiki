@@ -1,10 +1,46 @@
-## Garage Sets
+Files that change the environment:
+```
+ch_mph3_add.ymap
+ch_mph3_add_5.ybn
+ch_mph3_add_strm_0.ymap
+cs2_01_4.ybn
+cs2_01_5.ybn
+cs2_01_7.ybn
+hi@cs2_01_4.ybn
+hi@cs2_01_5.ybn
+hi@cs2_01_7.ybn
+hi@cs2_01_9.ybn
+vw_distlodlights_medium003.ymap
+vw_distlodlights_small002.ymap
+vw_lodlights_medium003.ymap
+vw_lodlights_small002.ymap
+hei_cs2_01.ymap
+hei_cs2_01_critical_0.ymap
+hei_cs2_01_long_0.ymap
+hei_cs2_01_strm_0.ymap
+hei_cs2_01_strm_1.ymap
+hei_cs2_01_strm_2.ymap
+hei_cs2_01_strm_3.ymap
+cs2_01_decal_carpark.ydr
+cs2_01_land02.ydr
+cs2_occl_02.ymap
+cs2_roadsb_wire_spline104.ydr
+cs2_roadsb_wire_spline121.ydr
+```
 
-Garage Sets
-1. Select the garage set you need
-2. Find the set with the same name in the [variants] folder and copy the .ytyp file
-3. Go to the stream folder and paste the copied file, agreeing to the replacement
-4. Restart the server completely and check your garage
+List of doors:
+```
+gc_bclub_door_metal
+gc_bclub_door_metal_2
+gc_bclub_door_metal_2_l
+gc_bclub_door_metal_2_r
+gc_bclub_door_metal_garage
+gc_bclub_door_metal_l
+gc_bclub_door_metal_r
+
+gc_bclub_basement_door
+```
+
 
 <table>
   <tr>
